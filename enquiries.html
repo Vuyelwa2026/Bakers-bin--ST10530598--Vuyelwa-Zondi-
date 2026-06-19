@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="css_assets/mystyles.css">
+    <!--Web titel-->
+    <title>Bakers bin </title>
+       <!-- jQuery library and files that load lightbox, -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- External javascript saved in js_assets folder -->
+<script src="js_assets/myjavascript.js"></script>
+
+<!-- Lightbox2 CSS - Provides the styling for the Lightbox, Image positioning, Next/Previous 
+buttons, Close button (×), Captions. Without this file, the Lightbox may still open but will be unstyled.-->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet" />
+
+<!--Lightbox2 js function (was build using jQuery, to function it needs jQuery to be loaded 
+first). Contains the Lightbox functionality, Opening images in a popup, Closing images,
+Gallery navigation, Image animations-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+</head>
+<body>
+    <header>
+        <!--Logo-->
+      <img src="images/replacement of logo.png" alt="logo">
+
+        <!--navigation menu-->
+    <nav class="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about_us.html">About us</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="enquiries.html">Enquiries</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    
+        <h1>Bakers bin</h1>
+    
+     </header>
+<!--Enqiry form -->
+     <main>
+    <h2>Enquiry form </h2>
+    
+    <form id="enquiryForm">
+    <label for="full_name">Full Name</label><br>
+    <input type="text" id="full_name" name="full_name" required><br><br>
+
+    <label for="surname">Surname</label><br>
+    <input type="text" id="surname" name="surname" required><br><br>
+
+    <label for="phone">Contact Number</label><br>
+    <input type="tel" id="phone" name="phone" required><br><br>
+
+    <label for="enquiry_type">Enquiry Type</label><br>
+    <select id="enquiry_type" name="enquiry_type" required>
+        <option value="">--Select--</option>
+        <option value="general">General</option>
+        <option value="order">Order</option>
+        <option value="feedback">Feedback</option>
+        <option value="complaint">Complaint</option>
+    </select><br><br>
+
+    <label for="inquiry">Inquiry</label><br>
+    <textarea id="inquiry" name="inquiry" rows="5" cols="40" required></textarea><br><br>
+
+    <button type="submit">Submit Enquiry</button>
+</form>
+
+<div id="message"></div>
+     </main>
+
+    <footer>
+    <p><center>Bakers Bin &copy;&trade;2026</center></p>
+    </footer>
+</body>
+</html>

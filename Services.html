@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bakers Bin Services Page">
+    <meta name="keywords" content="Bakers Bin, Services, Custom edible printing, Local delivery, Baking equipment Hire, Helium & Balloon Bar, Baking Workshop, Expert Advice, Bulk Supply, Gift vouchers, Sunday Shopping">
+     <link rel="stylesheet" href="css_assets/mystyles.css">
+
+    <!---Web titel-->
+    <title>Bakers bin </title>
+       <!-- jQuery library and files that load lightbox, -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- External javascript saved in js_assets folder -->
+<script src="js_assets/myjavascript.js"></script>
+
+<!-- Lightbox2 CSS - Provides the styling for the Lightbox, Image positioning, Next/Previous 
+buttons, Close button (×), Captions. Without this file, the Lightbox may still open but will be unstyled.-->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet" />
+
+<!--Lightbox2 js function (was build using jQuery, to function it needs jQuery to be loaded 
+first). Contains the Lightbox functionality, Opening images in a popup, Closing images,
+Gallery navigation, Image animations-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+</head>
+<body>
+    <header>
+        <!--Logo-->
+    <img src="images/replacement of logo.png" alt="logo">
+    <!--Navigation menu-->
+      <p id="status"></p>
+<button onclick="toggleTheme()">🌙 Dark Mode</button>
+<input type="text"
+       id="search"
+       placeholder="Search services..."
+       onkeyup="searchServices()">
+       <ul id="servicesList"></ul>
+    <nav class="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about_us.html">About us</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="enquiries.html">Enquiries</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav><br>
+   <!--Services -->
+    <h2><b>Services</b></h2>
+    <div class="card">
+<ul>
+        <li> <b>Core Services</b></li>
+        <br>
+
+        <li>Custom edible printing </li><li>Local delivery</li>
+        <li>Baking equiment Hire</li>
+        <li>Heluim & Baloon Bar</li><li>Baking Workshop</li>
+        <li>Expert Advice</li>
+
+        <br>
+        <li><b>Shopping and Convience </b></li>
+        <br>
+        <li>Bulk Supply</li>
+        <li>Gift vouchers</li>
+        <li>Sunday Shopping</li>
+
+    </ul>
+</div>
+    
+   <main>
+    <!--Images of the servvices we provide-->
+  <a href="images/large baloons .jpg" data-lightbox="services" data-title="Helium & Balloon Bar"><img src="images/baloons.jpg " alt="Helium & Balloon Bar"></a>
+  ></a>
+<a href="images/large equiment.jpg" data-lightbox="services" data-title="Baking Equipment"><img src="images/baking equiment.jpg" alt="Baking Equipment"> 
+    <img src="images/services small.jpg" alt="Our Services"></a>
+
+   </main>
+   <section class="booking-form">
+    <h2>Book a Service</h2>
+
+    <form id="bookingForm">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Contact Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="service">Select a Service:</label>
+        <select id="service" name="service" required>
+            <option value="">--Choose a Service--</option>
+            <option value="Custom Edible Printing">Custom Edible Printing</option>
+            <option value="Local Delivery">Local Delivery</option>
+            <option value="Baking Equipment Hire">Baking Equipment Hire</option>
+            <option value="Helium & Balloon Bar">Helium & Balloon Bar</option>
+            <option value="Baking Workshop">Baking Workshop</option>
+        </select>
+
+        <label for="date">Preferred Date:</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="message">Additional Information:</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+    <p id="bookingMessage"></p>
+</section>
+
+
+          </ul>
+
+
+        </nav>
+        
+    </header>
+    <footer>
+            <p><center>Bakers Bin &copy;&trade;2026</center></p>
+    </footer>
+</body>
+</html>

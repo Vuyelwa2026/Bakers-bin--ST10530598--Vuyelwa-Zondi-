@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="css_assets/mystyles.css">
+    <!--Web titel-->
+    <title>Bakers bin </title>
+       <!-- jQuery library and files that load lightbox, -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- External javascript saved in js_assets folder -->
+<script src="js_assets/myjavascript.js"></script>
+
+<!-- Lightbox2 CSS - Provides the styling for the Lightbox, Image positioning, Next/Previous 
+buttons, Close button (×), Captions. Without this file, the Lightbox may still open but will be unstyled.-->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet" />
+
+<!--Lightbox2 js function (was build using jQuery, to function it needs jQuery to be loaded 
+first). Contains the Lightbox functionality, Opening images in a popup, Closing images,
+Gallery navigation, Image animations-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+</head>
+<body>
+    <header>
+        <!--Logo-->
+       <img src="images/replacement of logo.png" alt="logo">
+    <h1>Bakers bin</h1>
+    <!--navigation menu-->
+    <nav class="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about_us.html">About us</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="enquiries.html">Enquiries</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main>
+        <!--Contact information -->
+        <section class="contact-info">
+            <h2>Contact</h2>
+            <p>010 593 9000</p>
+            <div>orders.warehouse@bakersbin.co.za</div>
+            <h3>Trading Hours</h3>
+            <ul>
+                <li>Monday-Friday: 09:00-16:45</li>
+                <li>Saturday: 09:00-16:45</li>
+                <li>Sunday: 09:00-13:45</li>
+                <li>Public holidays: 09:00-13:00</li>
+            </ul>
+        </section>
+        <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.878441414544!2d28.171521!3d-25.675324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ebfd913ba9dde51%3A0xb9731c64348d0dc7!2sBAKERS%20BIN!5e0!3m2!1sen!2sza!4v1776331658495!5m2!1sen!2sza" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <section class="contact-section">
+            <h2>Get in Touch</h2>
+            <div class="contact-layout">
+                
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name">
+
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email">
+
+                        <label for="phone">Contact Number</label>
+                        <input type="tel" id="phone" name="phone">
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+
+                        <button type="submit">Submit</button>
+                    </form>
+                    <p id="result"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+  <p><center>Bakers Bin &copy;&trade;2026</center></p>
+    </footer>
+</body>
+</html>
